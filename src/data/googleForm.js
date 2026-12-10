@@ -37,11 +37,11 @@ export const googleForm = {
 
 export const googleFormEnabled = () => Boolean(googleForm.formId)
 
-// Sends one response to the Google Form through our own /api/submit-form,
-// which forwards it to Google and reports Google's status.
-// Resolves only when Google answers 200; otherwise throws (shown as "failed").
+// Posts straight to Google Forms from the browser.
+// Google does not allow reading the reply (no CORS), so we use no-cors:
+// the request is still sent; we treat a completed send as success.
 export async function submitGoogleForm(values) {
-  const { entries } = googleForm
+  const { formId, entries } = googleForm
   const body = new URLSearchParams()
   const put = (key, value) => {
     if (entries[key] && value) body.append(`entry.${entries[key]}`, value)
@@ -67,11 +67,9 @@ export async function submitGoogleForm(values) {
     body.append(`entry.${entries.date}_day`, String(Number(day)))
   }
 
-  const res = await fetch('/api/submit-form', {
+  await fetch(`https://docs.google.com/forms/d/e/${formId}/formResponse`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    mode: 'no-cors',
     body,
   })
-  const result = await res.json().catch(() => ({ ok: false, status: res.status }))
-  if (!result.ok) throw new Error(`Google Form returned ${result.status}`)
 }

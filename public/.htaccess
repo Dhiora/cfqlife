@@ -13,9 +13,6 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-  # Booking form → PHP step that forwards to Google Forms
-  RewriteRule ^api/submit-form$ api/submit-form.php [L]
-
   # Old /book links → /contact (query string kept)
   RewriteRule ^book/?$ /contact [R=301,L]
 

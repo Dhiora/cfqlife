@@ -27,7 +27,7 @@ export const therapies = [
     shortName: 'HBOT',
     category: 'oxygen-ozone',
     icon: 'air',
-    duration: '60 min',
+    duration: '90 min',
     summary:
       'Rest inside a pressurised chamber while breathing concentrated oxygen, increasing the oxygen carried in your blood.',
     overview: [
@@ -53,8 +53,8 @@ export const therapies = [
       'Pregnancy — check with your own doctor first',
     ],
     options: [
-      { name: 'HBOT — General Wellness', duration: '60 min' },
-      { name: 'HBOT — Paediatric (Autism support)', duration: '60 min' },
+      { name: 'HBOT — General Wellness', duration: '90 min' },
+      { name: 'HBOT — Paediatric (Autism support)', duration: '90 min' },
     ],
   },
   {
@@ -99,7 +99,7 @@ export const therapies = [
     shortName: 'Cryotherapy',
     category: 'recovery-wellness',
     icon: 'ac_unit',
-    duration: null,
+    duration: '3 min',
     summary:
       'A short, supervised exposure to very cold, dry air inside a cryo chamber, used as part of a recovery routine.',
     overview: [
@@ -124,7 +124,7 @@ export const therapies = [
       'Pregnancy',
       'Open wounds or acute infection',
     ],
-    options: [{ name: 'Cryotherapy', duration: null }],
+    options: [{ name: 'Cryotherapy', duration: '3 min' }],
   },
   {
     slug: 'far-infrared-therapy',
@@ -132,7 +132,7 @@ export const therapies = [
     shortName: 'Far Infrared',
     category: 'recovery-wellness',
     icon: 'light_mode',
-    duration: null,
+    duration: '15 min',
     summary:
       'Infrared light warms the body directly, giving a deep, comfortable heat at a lower air temperature than a sauna.',
     overview: [
@@ -157,7 +157,7 @@ export const therapies = [
       'Heat sensitivity',
       'Implanted electronic devices',
     ],
-    options: [{ name: 'Far Infrared session', duration: null }],
+    options: [{ name: 'Far Infrared session', duration: '15 min' }],
   },
   {
     slug: 'ozone-sauna-therapy',
@@ -165,7 +165,7 @@ export const therapies = [
     shortName: 'Ozone Sauna',
     category: 'oxygen-ozone',
     icon: 'hot_tub',
-    duration: '30 min',
+    duration: '15 min',
     summary:
       'Sit in a warm cabinet with your head outside while steam opens the pores and ozone contacts the skin.',
     overview: [
@@ -191,7 +191,7 @@ export const therapies = [
       'Pregnancy',
     ],
     options: [
-      { name: 'Ozone Sauna', duration: '30 min' },
+      { name: 'Ozone Sauna', duration: '15 min' },
     ],
   },
   {
@@ -237,7 +237,7 @@ export const therapies = [
     shortName: 'Ozone Cupping',
     category: 'oxygen-ozone',
     icon: 'radio_button_checked',
-    duration: '15–30 min',
+    duration: '15 min',
     summary:
       'Special cupping attachments deliver a medical oxygen–ozone mixture to small areas of the face or jaw.',
     overview: [
@@ -263,7 +263,7 @@ export const therapies = [
       'Pregnancy',
     ],
     options: [
-      { name: 'Face O3 Cupping', duration: '30 min' },
+      { name: 'Face O3 Cupping', duration: '15 min' },
       { name: 'Face O3 Cupping — Kids', duration: '15 min' },
       { name: 'O3 Jaw Cupping', duration: '15 min' },
     ],
