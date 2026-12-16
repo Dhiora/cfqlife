@@ -59,7 +59,7 @@ export const clinicSchema = () => ({
     'Center for Quality Life Hyderabad',
   ],
   url: absoluteUrl('/'),
-  logo: absoluteUrl('/favicon.svg'),
+  logo: absoluteUrl('/images/logo-q.png'),
   image: absoluteUrl(DEFAULT_IMAGE),
   description: `Integrative therapy clinic in ${place}: hyperbaric oxygen therapy (HBOT), ozone therapy, IV vitamin C and glutathione, vitamin injections, cryotherapy, far infrared and more.`,
   telephone: clinic.phone.replace(/\s/g, ''),
